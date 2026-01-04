@@ -1,0 +1,21 @@
+# Visual Studio & .NET
+.vs/
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project specific (we want to keep data and models for this assignment)
+# but usually huge datasets are ignored. 
+# Keeping them as requester asked for "data/ with 30 examples".
+
+# Logs
+*.log

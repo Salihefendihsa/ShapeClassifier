@@ -1,0 +1,9 @@
+﻿  Geri y├╝klenecek projeler belirleniyor...
+  Geri y├╝kleme i├ğin t├╝m projeler g├╝ncel.
+  ShapeClassifier -> C:\Users\SAL─░H\OneDrive\Desktop\NTP ODEV 7\src\ShapeClassifier\bin\Debug\net8.0\ShapeClassifier.dll
+
+Olu┼şturma ba┼şar─▒l─▒ oldu.
+    0 Uyar─▒
+    0 Hata
+
+Ge├ğen S├╝re 00:00:01.69
